@@ -19,9 +19,10 @@ At this moment, I will focus on 1. Real life cryptanalysis problem 2. Strength o
 
 ## Numerical Algebraic Geometry
 
-Robotics 
+Robotics (forward kinematics/inverse kinematics) via **homotopy continuation** 
 
 
 ### Reference
 [Applied Algebra and Geometry: A SIAGA of Seven Pictures](https://arxiv.org/pdf/1603.08546v1.pdf), Anna Seigal (UCB), 2016
+
 [Ideals, Varieties and Algorithms], D. Cox, J. Little, D. O’Shea, Springer, 2007
