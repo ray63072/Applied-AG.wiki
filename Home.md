@@ -7,9 +7,12 @@ The plan of this page is for my personal interest on the applied mathematics, es
 
 At this moment, I will focus on 1. Real life cryptanalysis problem 2. Strength of coding 3. Quantum cryptography 
 
+### Reference
+[Applied cryptanalysis : breaking ciphers in the real world](http://tulips.ntu.edu.tw/search~S5*cht?/tapplied+cryptanalysis/tapplied+cryptanalysis/1%2C1%2C2%2CB/frameset&FF=tapplied+cryptanalysis+breaking+ciphers+in+the+real+world&1%2C%2C2/indexsort=-), Mark Stamp and Richard M. Low
+
 ## Optimisation and convex geometry 
 
-### Some reference:
+### Reference
 [Semidefinite optimisation and convex algebraic geometry](http://tulips.ntu.edu.tw/search*cht/?searchtype=t&searcharg=Semidefinite+Optimization+and+Convex+Algebraic+Geometry&searchscope=5&SUBMIT=查詢&SORT=DZ&sortdropdown=-&searchlimits=&searchorigarg=X%7Bu54C8%7D%7Bu5229%7D), Grigoriy Blekherman (GIT), Pablo A. Parrilo (MIT), and Rekha R. Thomas (UW), 2013
 
 [Correspondences between convex geometry and complex geometry](https://arxiv.org/abs/1607.06161), Brian Lehmann and Jian Xiao, 2016 
