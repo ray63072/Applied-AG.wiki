@@ -26,3 +26,7 @@ Robotics (forward kinematics/inverse kinematics) via **homotopy continuation**
 [Applied Algebra and Geometry: A SIAGA of Seven Pictures](https://arxiv.org/pdf/1603.08546v1.pdf), Anna Seigal (UCB), 2016
 
 [Ideals, Varieties and Algorithms], D. Cox, J. Little, D. O’Shea, Springer, 2007
+
+
+## Resource 
+[IMA Thematic Year on Applications of Algebraic Geometry](https://www.ima.umn.edu/2006-2007), 2006-2007
