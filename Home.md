@@ -17,4 +17,11 @@ At this moment, I will focus on 1. Real life cryptanalysis problem 2. Strength o
 
 [Correspondences between convex geometry and complex geometry](https://arxiv.org/abs/1607.06161), Brian Lehmann and Jian Xiao, 2016 
 
+## Numerical Algebraic Geometry
 
+Robotics 
+
+
+### Reference
+[Applied Algebra and Geometry: A SIAGA of Seven Pictures](https://arxiv.org/pdf/1603.08546v1.pdf), Anna Seigal (UCB), 2016
+[Ideals, Varieties and Algorithms], D. Cox, J. Little, D. O’Shea, Springer, 2007
