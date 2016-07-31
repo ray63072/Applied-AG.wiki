@@ -23,10 +23,14 @@ Robotics (forward kinematics/inverse kinematics) via **homotopy continuation**
 
 
 ### Reference
-[Applied Algebra and Geometry: A SIAGA of Seven Pictures](https://arxiv.org/pdf/1603.08546v1.pdf), Anna Seigal (UCB), 2016
 
 [Ideals, Varieties and Algorithms], D. Cox, J. Little, D. O’Shea, Springer, 2007
 
 
 ## Resource 
+
+Other possible topics and resource: Computer vision (polyhedral and tropical geoemtry); Topological invariant of data (persistent homology); Geometric Modeling (B´ezier surface); Tensor (machine learning, genomics, geometric complexity theory and statistics)
+
+
+[Applied Algebra and Geometry: A SIAGA of Seven Pictures](https://arxiv.org/pdf/1603.08546v1.pdf), Anna Seigal (UCB), 2016
 [IMA Thematic Year on Applications of Algebraic Geometry](https://www.ima.umn.edu/2006-2007), 2006-2007
