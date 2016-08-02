@@ -8,7 +8,7 @@ The plan of this page is for my personal interest on the applied mathematics, es
 At this moment, I will focus on 1. Real life cryptanalysis problem 2. Strength of coding 3. Quantum cryptography 
 
 ### Symmetry Crypto 
-1. Poly-alphabetic ciphers and statistical attack: Vigenere Cipher and Friedman's ``Coincidence of index.''
+1. Poly-alphabetic ciphers and statistical attack: Vigenere Cipher and Friedman's > Coincidence of index.> 
 
 
 ### Reference
