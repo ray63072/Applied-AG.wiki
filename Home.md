@@ -7,6 +7,10 @@ The plan of this page is for my personal interest on the applied mathematics, es
 
 At this moment, I will focus on 1. Real life cryptanalysis problem 2. Strength of coding 3. Quantum cryptography 
 
+### Symmetry Crypto 
+1. Poly-alphabetic ciphers and statistical attack: Vigenere Cipher and Friedman's ``Coincidence of index.''
+
+
 ### Reference
 [Applied cryptanalysis : breaking ciphers in the real world](http://tulips.ntu.edu.tw/search~S5*cht?/tapplied+cryptanalysis/tapplied+cryptanalysis/1%2C1%2C2%2CB/frameset&FF=tapplied+cryptanalysis+breaking+ciphers+in+the+real+world&1%2C%2C2/indexsort=-), Mark Stamp and Richard M. Low, 2007
 
